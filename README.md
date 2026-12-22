@@ -1,2 +1,19 @@
-# BOJ-Algorithm
-This is an auto push repository for Baekjoon Online Judge created with [BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub).
+# Baekjoon
+
+**총 74문제** · [풀이 목록](./%EB%B0%B1%EC%A4%80/) · [백준](https://www.acmicpc.net/)
+
+## 난이도별 풀이
+
+| 난이도 | 문제 수 |
+|---|---:|
+| [Bronze](./%EB%B0%B1%EC%A4%80/Bronze/) | 40 |
+| [Silver](./%EB%B0%B1%EC%A4%80/Silver/) | 27 |
+| [Gold](./%EB%B0%B1%EC%A4%80/Gold/) | 7 |
+
+## 사용 언어
+
+| 언어 | 문제 수 |
+|---|---:|
+| Python | 74 |
+
+문제 번호를 기준으로 집계합니다. 여러 언어로 푼 문제는 전체에서 한 번, 각 언어에서 한 번씩 셉니다.
